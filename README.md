@@ -1,3 +1,10 @@
+> **⚠️ This repository is archived and no longer maintained.**
+>
+> As of December 2026, this repository is archived and will not receive any further updates or support.
+>
+> See [Y25-346](https://github.com/sanger/cherrytrack/issues/293) for more information.
+> Issues and pull requests will not be reviewed. Use at your own risk.
+
 # Cherrytrack
 
 ![CI](https://github.com/sanger/cherrytrack/workflows/CI/badge.svg)
